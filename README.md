@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/kinerich">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&pause=0&color=8892B0&center=true&width=420&lines=%E2%96%B6+computer+science+student%0A%E2%96%B6+low-level+C+%26+systems+curious%0A%E2%96%B6+learning+by+building" alt="terminal info" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&pause=0&color=8892B0&center=true&width=420&lines=%E2%96%B6+computer+science+student%0A%E2%96%B6+low-level+C+%26+C%2B%2B+%2F+Linux%0A%E2%96%B6+building+real+systems" alt="terminal info" />
   </a>
 </p>
 
@@ -31,12 +31,31 @@ $ ./whoami --verbose
 {
   "name":       "kinerich",
   "role":       "CS student",
-  "languages":  ["C", "JavaScript", "CSS"],
-  "interests":  ["systems programming", "low-level debugging", "building things that run on Linux"],
-  "currently":  "learning more C & exploring the syscall layer",
+  "languages":  ["C", "C++", "Python"],
+  "focus":      ["systems programming", "Linux", "sockets & threads"],
+  "currently":  "building small systems projects from scratch",
   "status":     "open to opportunities"
 }
 ```
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!--                     PROJECTS                       -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/main/Emojis/Objects/Package.png" width="28" alt="projects" /> Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [http-server](https://github.com/kinerich/http-server) | Tiny HTTP/1.1 static file server, fork-per-connection | C, sockets |
+| [minishell](https://github.com/kinerich/minishell) | Small Unix shell with pipelines, quotes, builtins | C |
+| [chat-server](https://github.com/kinerich/chat-server) | Multi-client TCP chat room | C, pthreads |
+| [snake](https://github.com/kinerich/snake) | Terminal snake game, raw termios input | C |
+| [game-of-life](https://github.com/kinerich/game-of-life) | Conway's Game of Life in the terminal | C |
+| [memory-allocator](https://github.com/kinerich/memory-allocator) | malloc/free with boundary tags + coalescing | C |
+| [kv-store](https://github.com/kinerich/kv-store) | Append-only log KV store + hash index | C |
+| [rle-codec](https://github.com/kinerich/rle-codec) | Run-length file encoder/decoder | C |
+| [port-scanner](https://github.com/kinerich/port-scanner) | Non-blocking TCP port scanner | C, select |
+| [threadpool](https://github.com/kinerich/threadpool) | Generic thread pool with futures | C++17 |
 
 <!-- ═══════════════════════════════════════════════════ -->
 <!--                      TOOLBOX                       -->
@@ -45,7 +64,7 @@ $ ./whoami --verbose
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/main/Emojis/Objects/Hammer%20and%20Wrench.png" width="28" alt="tools" /> Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,js,html,css,git,linux,bash,github&theme=dark" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,git,linux,bash,github&theme=dark" alt="skills" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════ -->
